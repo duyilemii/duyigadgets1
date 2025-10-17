@@ -1,0 +1,229 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+nav{
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 6rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    align-items: center;
+}
+
+nav h1{
+    font-size: 24px;
+    margin: 0;
+    text-align: center;
+    font-family: "Condiment", sans-serif;
+    line-height: 100%;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+nav button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+nav button a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.hero-section{
+    text-align: center;
+    padding: 4rem 2rem;
+    background-image: url(image/Copilot_20251016_160355.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-section h2{
+    font-size: 48px;
+    margin-bottom: 1rem;
+}
+
+.hero-section button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Noto Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 2rem;
+}
+
+.popular-products{
+    padding: 4rem 2rem;
+    background-color: #f9f9f9;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-cards{
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    flex-wrap: wrap;
+    padding: 3rem;
+}
+
+.popular-products h2{
+    font-size: 3rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.product-card{
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    min-width: 250px;
+    flex: 0 0 auto;
+    padding: 1rem;
+    text-align: center;
+}
+
+.contact-us{
+    display: flex;
+    gap: 3rem;
+    flex-direction: column;
+    padding: 3rem 2rem;
+    background-color: #f9f9f9;
+    color: black;;
+}
+
+.contact-us div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact-us button{
+    background-color: transparent;
+    border:  none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-us img{
+    width: 4.8rem;
+    cursor: pointer;
+}
+
+.contact-us h2{
+    font-size: 5.4rem;
+    font-weight: 500;
+}
+
+.contact-us ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0 1rem;
+    display: flex;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    justify-content: space-between;
+}
+
+.contact-us ul li a{
+    text-decoration: none;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+.coming-soon{
+    padding: 4rem 2rem;
+    background-color: white;
+    color: black;
+    background-image: url(image/Copilot_20251016_165844.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 90vh;
+    width: 90%;
+    margin: auto;
+    border-radius: 3rem;
+}
+
+.coming-soon h2{
+    font-size: 6rem;
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.coming-soon span{
+    color: white;
+}
+
+.coming-soon p{
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+footer{
+    display: flex;
+    padding: 3rem 6rem;
+    font-size: 1rem;
+    justify-content: space-between;
+}
+
+.footer-one{
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+}
+
+.footer-two{
+    display: flex;
+    gap: 3rem;
+    width: 50%;
+}
